@@ -1,3 +1,12 @@
+      
+# How to run:
+1. First install pip install -r requirements.txt
+2. Than manually run the installation command from requirements-geometric.txt file for either cpu or gpu.
+3. run main.py file   
+      
+      
+      
+      
       precision    recall  f1-score   support
 
     MildDemented       0.00      0.00      0.00       896
